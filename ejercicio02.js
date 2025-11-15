@@ -2,7 +2,10 @@
 // Declara una función llamada "obtenerPI" que retorne el valor 3.1416
 
 //define tu función aquí
-
+function obtenerPI() {
+    let num = Math.PI
+    return parseFloat(num.toFixed(4))
+}
 
 // No modificar
 // Exporta la función para que pueda ser utilizada en otros archivos
